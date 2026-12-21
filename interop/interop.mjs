@@ -1,7 +1,6 @@
 // Rust jwt-simple 0.15.3 <-> @ysskrishna/pq-jwt interop. Not shipped.
 import { execFileSync } from 'node:child_process';
-const PKG = '/workspace/bots/opportunity-scout/2026-12-17/drafts/pq-jwt-fndsa/lib/index.js';
-const pq = await import(PKG);
+const pq = await import(new URL('../lib/index.js', import.meta.url));
 const B = new URL('./jwtharness/target/release/jwtharness', import.meta.url).pathname;
 const rs = (...a) => execFileSync(B, a).toString().trim();
 const hex = (b) => Buffer.from(b).toString('hex');

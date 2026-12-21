@@ -30,7 +30,7 @@ picked at random will not interoperate. This package does what `jwt-simple` does
 | Max \|s2\| coefficient | 2047 | **840** |
 
 Plain `@noble/post-quantum` with only the byte conversions still fails against `jwt-simple` in both directions,
-because of the HashToPoint endianness (see VERIFY.md, "control"). This package therefore ships a vendored copy of
+because of the HashToPoint endianness (shown by interop/control.mjs). This package therefore ships a vendored copy of
 noble's Falcon with a one-line, opt-in patch that switches HashToPoint to little-endian
 (`scripts/vendor-falcon.mjs` regenerates it). Everything else goes through noble unchanged.
 
