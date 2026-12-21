@@ -1,0 +1,60 @@
+{
+  "name": "@ysskrishna/pq-jwt",
+  "version": "0.1.0",
+  "description": "Post-quantum JWTs (FN-DSA-512 / Falcon) for JavaScript, byte-compatible with Rust jwt-simple 0.15.3",
+  "type": "module",
+  "main": "./lib/index.js",
+  "types": "./lib/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./lib/index.d.ts",
+      "default": "./lib/index.js"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "lib",
+    "README.md",
+    "LICENSE"
+  ],
+  "sideEffects": false,
+  "scripts": {
+    "build": "rm -rf lib && tsc -p . && mkdir -p lib/vendor && cp src/vendor/falcon-fndsa.js src/vendor/falcon-fndsa.d.ts lib/vendor/",
+    "vendor": "node scripts/vendor-falcon.mjs",
+    "test": "npm run build && node --test test/*.test.mjs",
+    "prepublishOnly": "npm test"
+  },
+  "keywords": [
+    "jwt",
+    "jws",
+    "post-quantum",
+    "pqc",
+    "falcon",
+    "fn-dsa",
+    "fips-206",
+    "jwt-simple",
+    "signature"
+  ],
+  "author": "ysskrishna",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/ysskrishna/pq-jwt.git"
+  },
+  "homepage": "https://github.com/ysskrishna/pq-jwt#readme",
+  "bugs": {
+    "url": "https://github.com/ysskrishna/pq-jwt/issues"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@noble/curves": "^2.5.0",
+    "@noble/hashes": "^2.5.0",
+    "@noble/post-quantum": "0.8.0"
+  },
+  "devDependencies": {
+    "@types/node": "^26.6.12",
+    "typescript": "^7.0.2"
+  }
+}
