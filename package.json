@@ -15,11 +15,12 @@
   "files": [
     "lib",
     "README.md",
-    "LICENSE"
+    "LICENSE",
+    "THIRD_PARTY_LICENSES"
   ],
   "sideEffects": false,
   "scripts": {
-    "build": "rm -rf lib && tsc -p . && mkdir -p lib/vendor && cp src/vendor/falcon-fndsa.js src/vendor/falcon-fndsa.d.ts lib/vendor/",
+    "build": "rm -rf lib && tsc -p . && mkdir -p lib/vendor && cp src/vendor/falcon-fndsa.js src/vendor/falcon-fndsa.d.ts lib/vendor/ && cp THIRD_PARTY_LICENSES lib/vendor/LICENSE.noble-post-quantum",
     "vendor": "node scripts/vendor-falcon.mjs",
     "test": "npm run build && node --test test/*.test.mjs",
     "prepublishOnly": "npm test"
@@ -46,7 +47,7 @@
     "url": "https://github.com/ysskrishna/pq-jwt/issues"
   },
   "engines": {
-    "node": ">=20"
+    "node": ">=20.19.0"
   },
   "dependencies": {
     "@noble/curves": "^2.5.0",

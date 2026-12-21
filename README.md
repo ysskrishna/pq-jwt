@@ -6,7 +6,7 @@
 
 Post-quantum JWTs for JavaScript and TypeScript, using **FN-DSA-512 (Falcon-512)**. Tokens, keys and JWKs are **byte-compatible with Rust [`jwt-simple`](https://crates.io/crates/jwt-simple) 0.15.3**. A Node service can verify tokens a Rust service issued, and the other way round.
 
-ESM, with TypeScript types. It runs in Node 20 or newer, browsers, Deno, Bun and edge runtimes. It has no dependencies outside the `@noble/*` family.
+ESM, with TypeScript types. It runs in Node 20.19 or newer, browsers, Deno, Bun and edge runtimes. It has no dependencies outside the `@noble/*` family.
 
 ## Features
 
@@ -18,13 +18,8 @@ ESM, with TypeScript types. It runs in Node 20 or newer, browsers, Deno, Bun and
 
 ## Installation
 
-Clone the repository and install from the checkout. Nothing is published to a registry yet.
-
 ```sh
-git clone https://github.com/ysskrishna/pq-jwt.git
-cd pq-jwt
-npm ci
-npm run build
+npm i @ysskrishna/pq-jwt
 ```
 
 The package entry is `lib/index.js` with types in `lib/index.d.ts`.
@@ -114,9 +109,13 @@ On Node 24, x86-64, one core: keygen about 170 ms, sign about 3.7 ms, verify abo
 
 ## Development
 
-Requires Node 20 or newer.
+Requires Node 20.19 or newer.
+
+From source:
 
 ```sh
+git clone https://github.com/ysskrishna/pq-jwt.git
+cd pq-jwt
 npm ci
 npm test
 ```
@@ -169,7 +168,7 @@ If you find this tool helpful:
 
 MIT © [Y. Siva Sai Krishna](https://github.com/ysskrishna) - see [LICENSE](LICENSE) for details.
 
-The vendored Falcon file is generated from `@noble/post-quantum` (MIT, Copyright (c) 2024 Paul Miller). `test/jwt-simple-fndsa512-vector.json` is the FNDSA512_JOSE test vector from jwt-simple 0.15.3 (ISC, Copyright (c) Frank Denis).
+The vendored Falcon file is generated from `@noble/post-quantum` (MIT, Copyright (c) 2024 Paul Miller). The full notice is in [THIRD_PARTY_LICENSES](THIRD_PARTY_LICENSES) and ships as `lib/vendor/LICENSE.noble-post-quantum`. `test/jwt-simple-fndsa512-vector.json` is the FNDSA512_JOSE test vector from jwt-simple 0.15.3 (ISC, Copyright (c) Frank Denis).
 
 ---
 
