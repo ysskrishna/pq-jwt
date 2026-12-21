@@ -9,7 +9,7 @@ jwt-simple changes it.
 
 The published surface is `src/index.ts` and `src/codec.ts`. `interop/` is a
 local Rust harness and is not part of the npm package (`files` is `lib`,
-`README.md` and `LICENSE`).
+`README.md`, `LICENSE` and `THIRD_PARTY_LICENSES`).
 
 ## Architecture
 
@@ -29,11 +29,12 @@ local Rust harness and is not part of the npm package (`files` is `lib`,
 
 ## Checks
 
-- Node 20 or newer. `npm test` builds with `tsc`, copies the vendored Falcon
-  files into `lib/vendor`, then runs `node --test test/*.test.mjs`.
+- Node 20.19 or newer. `npm test` builds with `tsc`, copies the vendored Falcon
+  files and the noble MIT notice into `lib/vendor`, then runs
+  `node --test test/*.test.mjs`.
 - `npm run build` is the same compile without the tests. `lib/` is gitignored.
 - CI (`.github/workflows/ci.yml`) runs `npm ci`, `npm test` and `npm pack --dry-run`
-  on Node 20, 22 and 24.
+  on Node 20.19, 22 and 24.
 - The Rust interop harness is optional and is not part of `npm test`. Build it
   with `cargo build --release --manifest-path interop/jwtharness/Cargo.toml`,
   then run `node interop/interop.mjs`.
