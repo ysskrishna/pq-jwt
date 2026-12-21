@@ -1,6 +1,6 @@
 {
   "name": "@ysskrishna/pq-jwt",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "description": "Post-quantum JWTs (FN-DSA-512 / Falcon) for JavaScript, byte-compatible with Rust jwt-simple 0.15.3",
   "type": "module",
   "main": "./lib/index.js",

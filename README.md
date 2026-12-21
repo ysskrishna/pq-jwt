@@ -1,6 +1,10 @@
 # PQ JWT
 
 [![CI](https://github.com/ysskrishna/pq-jwt/actions/workflows/ci.yml/badge.svg)](https://github.com/ysskrishna/pq-jwt/actions/workflows/ci.yml)
+[![npm version](https://img.shields.io/npm/v/@ysskrishna/pq-jwt.svg?style=flat-square)](https://www.npmjs.com/package/@ysskrishna/pq-jwt)
+[![npm downloads](https://img.shields.io/npm/dm/@ysskrishna/pq-jwt.svg?style=flat-square)](https://www.npmjs.com/package/@ysskrishna/pq-jwt)
+[![Context7](https://img.shields.io/badge/Context7-docs-18181B)](https://context7.com/ysskrishna/pq-jwt)
+[![Ask DeepWiki](https://img.shields.io/badge/DeepWiki-ask-18181B)](https://deepwiki.com/ysskrishna/pq-jwt)
 [![License](https://img.shields.io/badge/license-MIT-green.svg)](https://github.com/ysskrishna/pq-jwt/blob/main/LICENSE)
 [![Author site](https://img.shields.io/badge/author-ysskrishna.space-informational)](https://ysskrishna.space)
 
@@ -140,6 +144,7 @@ node interop/interop.mjs
 ## Project links
 
 - [Source code](https://github.com/ysskrishna/pq-jwt)
+- [npm package](https://www.npmjs.com/package/@ysskrishna/pq-jwt)
 - [Issue tracker](https://github.com/ysskrishna/pq-jwt/issues)
 - [Changelog](CHANGELOG.md)
 
